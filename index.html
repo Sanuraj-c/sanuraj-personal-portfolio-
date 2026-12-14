@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SANU RAJ C | BCA Student &amp; Python Developer</title>
+  <meta name="description"
+    content="Personal portfolio of Sanu Raj C — BCA Student at CCSIT Malappuram, Python Developer, AI/ML enthusiast, and basic video editor.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Mobile Top Header -->
+  <header class="mobile-header" id="top">
+    <a href="#hero" class="mobile-brand">SANU RAJ C</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false"
+      aria-controls="mobileMenu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+      <a href="#hero" class="mobile-link">Home</a>
+      <a href="#about" class="mobile-link">About Me</a>
+      <a href="#skills" class="mobile-link">Skills &amp; Expertise</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#services" class="mobile-link">Services</a>
+      <a href="#contact" class="mobile-link">Contact Us</a>
+    </nav>
+  </header>
+
+  <!-- Floating Right Icon Strip (matches reference design) -->
+  <nav class="floating-icon-nav" aria-label="Quick section icons">
+    <a href="#hero" class="icon-nav-item active" data-section="hero" title="Home" aria-label="Home">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 3l9 8h-3v9h-5v-6h-2v6H6v-9H3l9-8z" />
+      </svg>
+    </a>
+    <a href="#about" class="icon-nav-item" data-section="about" title="About Me" aria-label="About Me">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5zm0 2c-4.4 0-8 2.2-8 5v2h16v-2c0-2.8-3.6-5-8-5z" />
+      </svg>
+    </a>
+    <a href="#skills" class="icon-nav-item" data-section="skills" title="Skills & Expertise"
+      aria-label="Skills & Expertise">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z" />
+      </svg>
+    </a>
+    <a href="#projects" class="icon-nav-item" data-section="projects" title="Projects" aria-label="Projects">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M10 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z" />
+      </svg>
+    </a>
+    <a href="#services" class="icon-nav-item" data-section="services" title="Services" aria-label="Services">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+        <path
+          d="M20 6h-4V4c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v2H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6 0h-4V4h4v2z" />
+      </svg>
+    </a>
+    <a href="#contact" class="icon-nav-item" data-section="contact" title="Contact Us" aria-label="Contact Us">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M2 21l21-9L2 3v7l15 2-15 2v7z" />
+      </svg>
+    </a>
+  </nav>
+
+  <!-- 1. Hero Section (Split White + Monochrome Portrait Studio Panel) -->
+  <section class="hero-section" id="hero">
+    <div class="hero-split">
+      <div class="hero-left">
+        <div class="hero-copy">
+          <p class="hero-greeting">HI THERE!</p>
+          <h1 class="hero-heading">
+            <span class="heading-solid">I'M</span>
+            <span class="heading-outline">SANU RAJ C</span>
+          </h1>
+          <div class="hero-role-badge">
+            BCA STUDENT &bull; PYTHON DEVELOPER
+          </div>
+          <p class="hero-location">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" />
+            </svg>
+            MALAPPURAM, KERALA, INDIA
+          </p>
+          <p class="hero-summary">
+            Building practical software and AI-powered applications with Python, computer vision, and web technologies
+            &mdash; plus clean, engaging video edits.
+          </p>
+          <div class="hero-buttons">
+            <a href="#about" class="btn-pill btn-amber">MORE ABOUT ME</a>
+            <a href="#projects" class="btn-pill btn-outline-dark">VIEW PROJECTS</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="portrait-stage">
+          <div class="portrait-frame" aria-label="Profile photo of Sanu Raj C">
+            <img src="20261213_145450 (1).jpg" alt="Sanu Raj C" class="portrait-svg">
+            <div class="portrait-caption">
+              <span>SANU RAJ C</span>
+              <small>BCA &bull; CCSIT MALAPPURAM</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Workspace Shell with Persistent Amber Sidebar -->
+  <div class="portfolio-shell">
+    <aside class="amber-sidebar" aria-label="Primary sidebar navigation">
+      <div class="sidebar-portrait">
+        <img src="20261213_145450 (1).jpg" alt="Sanu Raj C" class="sidebar-avatar-svg">
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="#hero" class="sidebar-link">HOME</a>
+        <a href="#about" class="sidebar-link active">ABOUT ME</a>
+        <a href="#skills" class="sidebar-link">SKILLS</a>
+        <a href="#projects" class="sidebar-link">PROJECTS</a>
+        <a href="#services" class="sidebar-link">SERVICES</a>
+        <a href="#contact" class="sidebar-link">CONTACT</a>
+      </nav>
+    </aside>
+
+    <main class="main-canvas">
+      <!-- 2. About Me Section -->
+      <section class="canvas-section" id="about">
+        <div class="section-box-title">
+          <h2>ABOUT ME</h2>
+        </div>
+
+        <p class="about-lead">
+          I'm <strong>Sanu Raj C</strong>, A BCA (Bachelor of Computer Applications) student from Malappuram, Kerala,
+          India, passionate about building practical software and AI-powered applications.
+        </p>
+        <p class="about-body">
+          I enjoy working with Python, computer vision, and web technologies to solve real-world problems&mdash;like
+          <strong>RoadWatch</strong>, an AI-based pothole detection and reporting app. Alongside coding, I'm exploring
+          cybersecurity, generative AI, and sharpening my creative video editing skills.
+        </p>
+
+        <div class="about-two-col">
+          <!-- Dark Stats Grid matching reference design -->
+          <div class="dark-stats-grid">
+            <div class="dark-stat-cell">
+              <strong>2024&ndash;2028</strong>
+              <span>BCA AT CCSIT MALAPPURAM</span>
+            </div>
+            <div class="dark-stat-cell">
+              <strong>INTERMEDIATE</strong>
+              <span>OVERALL SKILL LEVEL</span>
+            </div>
+            <div class="dark-stat-cell">
+              <strong>2+</strong>
+              <span>INDUSTRY CERTIFICATES</span>
+            </div>
+            <div class="dark-stat-cell">
+              <strong>AI-Based Road Damage Detection</strong>
+              <span>ONGOING AI PROJECT</span>
+            </div>
+          </div>
+
+          <!-- Areas of Interest ("What I Focus On") -->
+          <div class="focus-panel">
+            <h3>MAIN AREAS OF INTEREST</h3>
+            <ul class="interest-list">
+              <li>
+                <span class="interest-bullet">01</span>
+                <div>
+                  <strong>Python Development</strong>
+                  <p>Building practical automation scripts, computer vision workflows, and backend utilities.</p>
+                </div>
+              </li>
+              <li>
+                <span class="interest-bullet">02</span>
+                <div>
+                  <strong>Artificial Intelligence / ML &amp; GenAI</strong>
+                  <p>Exploring YOLOv8 object detection, data analytics, and modern Generative AI tools.</p>
+                </div>
+              </li>
+              <li>
+                <span class="interest-bullet">03</span>
+                <div>
+                  <strong>Cybersecurity &amp; Video Editing</strong>
+                  <p>Learning security fundamentals while creating clean short-form &amp; YouTube video edits.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Education & Certifications Sub-Grid -->
+        <div class="resume-subgrid">
+          <div class="resume-block">
+            <h3 class="subgrid-heading">EDUCATION</h3>
+            <div class="timeline-cards">
+              <div class="info-card">
+                <span class="amber-tag">2024 &ndash; 2028</span>
+                <h4>Bachelor of Computer Applications (BCA)</h4>
+                <p class="card-org">CCSIT Malappuram</p>
+                <p>Focused on programming, web development, database systems, and AI applications.</p>
+              </div>
+              <div class="info-card">
+                <span class="amber-tag">HIGHER SECONDARY</span>
+                <h4>Field Technician Computing &amp; Peripherals (FTCP)</h4>
+                <p class="card-org">Vocational / Hardware &amp; Systems</p>
+                <p>Hands-on grounding in computer hardware, assembly, and peripheral troubleshooting.</p>
+              </div>
+              <div class="info-card">
+                <span class="amber-tag">1-YEAR DIPLOMA</span>
+                <h4>Diploma in Automobile</h4>
+                <p class="card-org">Technical Qualification</p>
+                <p>Practical engineering discipline and mechanical systems diagnostics.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="resume-block">
+            <h3 class="subgrid-heading">CERTIFICATIONS &amp; TRAINING</h3>
+            <div class="timeline-cards">
+              <div class="info-card">
+                <span class="amber-tag">4-WEEK INTERNSHIP</span>
+                <h4>Artificial Intelligence &amp; Machine Learning</h4>
+                <p class="card-org">Edunet Foundation &times; ASAP Kerala</p>
+                <p>Completed a 4-week AI &amp; ML internship conducted in collaboration with Additional Skill
+                  Acquisition Programme (ASAP) Kerala and implemented by Edunet Foundation.</p>
+              </div>
+              <div class="info-card">
+                <span class="amber-tag">30-DAY MASTER CLASS</span>
+                <h4>Data Analytics Master Class</h4>
+                <p class="card-org">NoviTech R&amp;D Private Limited</p>
+                <p>Completed an intensive 30-day master class covering data analytics concepts, workflows, and practical
+                  insights.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Skills & Expertise Section -->
+      <section class="canvas-section" id="skills">
+        <div class="section-box-title">
+          <h2>SKILLS &amp; EXPERTISE</h2>
+        </div>
+
+        <div class="skills-summary-bar">
+          <span>Overall Rating: <strong>Intermediate</strong></span>
+          <span>Core Focus: <strong>Python, Web Basics, AI/ML &amp; Video Editing</strong></span>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-panel">
+            <h3>PROGRAMMING LANGUAGES</h3>
+            <p class="panel-note">Basic to intermediate hands-on knowledge across core languages.</p>
+            <div class="chip-grid">
+              <div class="skill-chip"><span>Python</span><small>Intermediate</small></div>
+              <div class="skill-chip"><span>HTML</span><small>Basic+</small></div>
+              <div class="skill-chip"><span>CSS</span><small>Basic+</small></div>
+              <div class="skill-chip"><span>JavaScript</span><small>Basic</small></div>
+              <div class="skill-chip"><span>C</span><small>Basic</small></div>
+              <div class="skill-chip"><span>Java</span><small>Basic</small></div>
+              <div class="skill-chip"><span>PHP</span><small>Basic</small></div>
+            </div>
+          </div>
+
+          <div class="skill-panel">
+            <h3>TECHNOLOGIES, TOOLS &amp; MEDIA</h3>
+            <p class="panel-note">Tools used across software projects, coursework, and editing.</p>
+            <div class="chip-grid">
+              <div class="skill-chip"><span>VS Code</span><small>Daily Editor</small></div>
+              <div class="skill-chip"><span>Git &amp; GitHub</span><small>Version Control</small></div>
+              <div class="skill-chip"><span>YOLOv8 &amp; CV</span><small>RoadWatch AI</small></div>
+              <div class="skill-chip"><span>Streamlit &amp; SQLite</span><small>App Stack</small></div>
+              <div class="skill-chip"><span>Folium Maps</span><small>Geo Heatmaps</small></div>
+              <div class="skill-chip"><span>Cybersecurity &amp; GenAI</span><small>Core Interest</small></div>
+              <div class="skill-chip"><span>Video Editing</span><small>Cuts, Sync, Reels</small></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Projects Section -->
+      <section class="canvas-section" id="projects">
+        <div class="section-box-title">
+          <h2>PROJECTS</h2>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Project categories">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">ALL</button>
+          <button class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI &amp; PYTHON</button>
+          <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">WEB &amp; BCA</button>
+          <button class="filter-btn" data-filter="video" role="tab" aria-selected="false">VIDEO EDITS</button>
+        </div>
+
+        <!-- Flagship Ongoing Project Banner -->
+        <article class="featured-project" data-category="ai">
+          <div class="featured-head">
+            <div>
+              <span class="amber-tag">ONGOING FLAGSHIP PROJECT</span>
+              <h3>RoadWatch &mdash; AI Pothole Detection &amp; Reporting App</h3>
+            </div>
+            <a href="https://github.com/Sanuraj-c" target="_blank" rel="noopener noreferrer"
+              class="btn-pill btn-amber">GITHUB REPO</a>
+          </div>
+          <p>
+            A citizen-friendly road damage reporting system where anyone can upload or capture a road photo without
+            logging in. A <strong>YOLOv8</strong> model detects potholes and cracks, a severity module scores each as
+            Low / Medium / High using box size and confidence, and GPS coordinates are extracted from photo EXIF (with
+            browser geolocation and manual lat/long fallbacks).
+          </p>
+          <div class="pipeline-steps">
+            <div class="pipe-step"><strong>1. Detect</strong><span>YOLOv8 + Severity</span></div>
+            <div class="pipe-step"><strong>2. Locate</strong><span>EXIF / GPS Fallback</span></div>
+            <div class="pipe-step"><strong>3. Map</strong><span>SQLite + Folium Heatmap</span></div>
+            <div class="pipe-step"><strong>4. Action</strong><span>Streamlit Admin + Gmail SMTP</span></div>
+          </div>
+          <div class="featured-footer">
+            <div class="tech-pills">
+              <span>Python</span>
+              <span>YOLOv8</span>
+              <span>Streamlit</span>
+              <span>SQLite</span>
+              <span>Folium</span>
+              <span>Gmail SMTP</span>
+            </div>
+            <button class="text-action-btn" data-project="roadwatch">FULL ARCHITECTURE &rarr;</button>
+          </div>
+        </article>
+
+        <div class="projects-grid">
+          <article class="project-card" data-category="web">
+            <div class="project-card-top card-dark">
+              <span class="amber-tag">WEB &amp; BCA</span>
+              <h4>Personal Portfolio Website</h4>
+            </div>
+            <div class="project-card-body">
+              <p>Responsive static portfolio built with semantic HTML, CSS, and JavaScript featuring category filters,
+                project modals, and clean navigation.</p>
+              <div class="tech-pills">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+              <button class="text-action-btn" data-project="portfolio-site">VIEW DETAILS &rarr;</button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="ai">
+            <div class="project-card-top card-amber">
+              <span class="dark-tag">AI &amp; DATA</span>
+              <h4>AI/ML &amp; Data Analytics Practice</h4>
+            </div>
+            <div class="project-card-body">
+              <p>Hands-on exercises and mini-experiments from my 4-week Edunet Foundation &times; ASAP Kerala AI/ML
+                internship and NoviTech Data Analytics master class.</p>
+              <div class="tech-pills">
+                <span>Python</span>
+                <span>ML Basics</span>
+                <span>Data Analytics</span>
+              </div>
+              <button class="text-action-btn" data-project="ai-training">VIEW DETAILS &rarr;</button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="video">
+            <div class="project-card-top card-charcoal">
+              <span class="amber-tag">VIDEO EDIT</span>
+              <h4>Short-Form Reels &amp; Tech Edits</h4>
+            </div>
+            <div class="project-card-body">
+              <p>Clean vertical reels and tutorial cuts focusing on tight pacing, beat-matched transitions, clear audio,
+                and readable captions.</p>
+              <div class="tech-pills">
+                <span>Beat Sync</span>
+                <span>Audio Cleanup</span>
+                <span>Captions</span>
+              </div>
+              <button class="text-action-btn" data-project="video-edits">VIEW DETAILS &rarr;</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 5. Services Section -->
+      <section class="canvas-section" id="services">
+        <div class="section-box-title">
+          <h2>SERVICES</h2>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-num">01</div>
+            <h3>Python &amp; AI Prototypes</h3>
+            <p>Starter Python scripts, computer vision demos, and Streamlit prototypes for real-world problem solving.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="service-num">02</div>
+            <h3>Simple Web &amp; Portfolio Sites</h3>
+            <p>Clean, responsive static websites built with HTML, CSS, and JavaScript for students and creators.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-num">03</div>
+            <h3>Basic Video Editing</h3>
+            <p>Short-form Instagram Reels, YouTube Shorts, and clean tutorial cuts with synced audio and captions.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-num">04</div>
+            <h3>Student Mini-Projects</h3>
+            <p>Academic software prototypes, clean UI layouts, and GitHub-hosted project builds.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Contact Us Section -->
+      <section class="canvas-section" id="contact">
+        <div class="section-box-title">
+          <h2>CONTACT US</h2>
+        </div>
+
+        <p class="contact-intro">
+          Feel <strong>free</strong> to contact me for Python projects, BCA collaborations, or basic video editing work!
+        </p>
+
+        <div class="contact-layout">
+          <div class="contact-cards">
+            <a href="mailto:sanuedits26@gmail.com" class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">PROFESSIONAL EMAIL</span>
+                <strong>sanuedits26@gmail.com</strong>
+              </div>
+            </a>
+
+            <a href="https://github.com/Sanuraj-c" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2A10 10 0 0 0 8.84 21.5c.5.08.66-.23.66-.5v-1.69C6.73 19.91 6.14 18 6.14 18A2.69 2.69 0 0 0 5 16.5c-.91-.62.07-.6.07-.6a2.1 2.1 0 0 1 1.53 1 2.15 2.15 0 0 0 2.91.83 2.16 2.16 0 0 1 .63-1.34c-2.22-.25-4.55-1.11-4.55-4.92a3.86 3.86 0 0 1 1-2.69 3.58 3.58 0 0 1 .1-2.64s.84-.27 2.75 1a9.63 9.63 0 0 1 5 0c1.91-1.29 2.75-1 2.75-1a3.58 3.58 0 0 1 .1 2.64 3.86 3.86 0 0 1 1 2.69c0 3.82-2.34 4.66-4.57 4.91a2.39 2.39 0 0 1 .69 1.85V21c0 .27.16.59.67.5A10 10 0 0 0 12 2z" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">GITHUB PROFILE</span>
+                <strong>github.com/Sanuraj-c</strong>
+              </div>
+            </a>
+
+            <a href="https://www.linkedin.com/in/sanu-raj-c-419400417?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+              target="_blank" rel="noopener noreferrer" class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">LINKEDIN PROFILE</span>
+                <strong>Sanu Raj C</strong>
+              </div>
+            </a>
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">LOCATION</span>
+                <strong>Malappuram, Kerala, India</strong>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">YOUR NAME</label>
+              <input type="text" id="name" name="name" placeholder="Enter your name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">EMAIL ADDRESS</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="service">TOPIC</label>
+              <select id="service" name="service">
+                <option value="Python / AI Project">Python / AI Project</option>
+                <option value="Simple Website">Simple Portfolio / Website</option>
+                <option value="Video Editing">Basic Video Editing</option>
+                <option value="Collaboration">Student Collaboration</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">MESSAGE</label>
+              <textarea id="message" name="message" rows="4" placeholder="Write your message for Sanu Raj C..."
+                required></textarea>
+            </div>
+            <button type="submit" class="btn-pill btn-amber btn-full">SEND MESSAGE</button>
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <p class="thanks-signoff">THANKS FOR VISITING!</p>
+      </section>
+
+      <footer class="canvas-footer">
+        <span>&copy; <span id="year"></span> SANU RAJ C &bull; CCSIT MALAPPURAM</span>
+        <a href="#hero">BACK TO TOP &uarr;</a>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close project details">&times;</button>
+      <span class="amber-tag" id="modalBadge">PROJECT</span>
+      <h3 id="modalTitle">Project Title</h3>
+      <p id="modalDesc"></p>
+      <ul class="modal-highlights" id="modalHighlights"></ul>
+      <div class="modal-footer">
+        <a href="https://github.com/Sanuraj-c" target="_blank" rel="noopener noreferrer"
+          class="btn-pill btn-amber">VISIT GITHUB</a>
+        <a href="#contact" class="btn-pill btn-outline-dark" id="modalCta">CONTACT ME</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

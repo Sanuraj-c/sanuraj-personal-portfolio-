@@ -1,0 +1,101 @@
+<!-- 4. Projects Section -->
+<section class="canvas-section" id="projects">
+  <div class="section-box-title">
+    <h2>PROJECTS</h2>
+  </div>
+
+  <div class="filter-bar" role="tablist" aria-label="Project categories">
+    <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">ALL</button>
+    <button class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI &amp; PYTHON</button>
+    <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">WEB &amp; BCA</button>
+    <button class="filter-btn" data-filter="video" role="tab" aria-selected="false">VIDEO EDITS</button>
+  </div>
+
+  <!-- Flagship Ongoing Project Banner -->
+  <article class="featured-project" data-category="ai">
+    <div class="featured-head">
+      <div>
+        <span class="amber-tag">ONGOING FLAGSHIP PROJECT</span>
+        <h3>RoadWatch &mdash; AI Pothole Detection &amp; Reporting App</h3>
+      </div>
+      <a href="https://github.com/Sanuraj-c" target="_blank" rel="noopener noreferrer"
+        class="btn-pill btn-amber">GITHUB REPO</a>
+    </div>
+    <p>
+      A citizen-friendly road damage reporting system where anyone can upload or capture a road photo without
+      logging in. A <strong>YOLOv8</strong> model detects potholes and cracks, a severity module scores each as
+      Low / Medium / High using box size and confidence, and GPS coordinates are extracted from photo EXIF (with
+      browser geolocation and manual lat/long fallbacks).
+    </p>
+    <div class="pipeline-steps">
+      <div class="pipe-step"><strong>1. Detect</strong><span>YOLOv8 + Severity</span></div>
+      <div class="pipe-step"><strong>2. Locate</strong><span>EXIF / GPS Fallback</span></div>
+      <div class="pipe-step"><strong>3. Map</strong><span>SQLite + Folium Heatmap</span></div>
+      <div class="pipe-step"><strong>4. Action</strong><span>Streamlit Admin + Gmail SMTP</span></div>
+    </div>
+    <div class="featured-footer">
+      <div class="tech-pills">
+        <span>Python</span>
+        <span>YOLOv8</span>
+        <span>Streamlit</span>
+        <span>SQLite</span>
+        <span>Folium</span>
+        <span>Gmail SMTP</span>
+      </div>
+      <button class="text-action-btn" data-project="roadwatch">FULL ARCHITECTURE &rarr;</button>
+    </div>
+  </article>
+
+  <div class="projects-grid">
+    <article class="project-card" data-category="web">
+      <div class="project-card-top card-dark">
+        <span class="amber-tag">WEB &amp; BCA</span>
+        <h4>Personal Portfolio Website</h4>
+      </div>
+      <div class="project-card-body">
+        <p>Responsive static portfolio built with semantic HTML, CSS, and JavaScript featuring category filters,
+          project modals, and clean navigation.</p>
+        <div class="tech-pills">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+        </div>
+        <button class="text-action-btn" data-project="portfolio-site">VIEW DETAILS &rarr;</button>
+      </div>
+    </article>
+
+    <article class="project-card" data-category="ai">
+      <div class="project-card-top card-amber">
+        <span class="dark-tag">AI &amp; DATA</span>
+        <h4>AI/ML &amp; Data Analytics Practice</h4>
+      </div>
+      <div class="project-card-body">
+        <p>Hands-on exercises and mini-experiments from my 4-week Edunet Foundation &times; ASAP Kerala AI/ML
+          internship and NoviTech Data Analytics master class.</p>
+        <div class="tech-pills">
+          <span>Python</span>
+          <span>ML Basics</span>
+          <span>Data Analytics</span>
+        </div>
+        <button class="text-action-btn" data-project="ai-training">VIEW DETAILS &rarr;</button>
+      </div>
+    </article>
+
+    <article class="project-card" data-category="video">
+      <div class="project-card-top card-charcoal">
+        <span class="amber-tag">VIDEO EDIT</span>
+        <h4>Short-Form Reels &amp; Tech Edits</h4>
+      </div>
+      <div class="project-card-body">
+        <p>Clean vertical reels and tutorial cuts focusing on tight pacing, beat-matched transitions, clear audio,
+          and readable captions.</p>
+        <div class="tech-pills">
+          <span>Beat Sync</span>
+          <span>Audio Cleanup</span>
+          <span>Captions</span>
+        </div>
+        <button class="text-action-btn" data-project="video-edits">VIEW DETAILS &rarr;</button>
+      </div>
+    </article>
+  </div>
+</section>
